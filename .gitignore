@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editors
+.vscode/
+.DS_Store
+
+# Chroma / vector DB (can be huge)
+chroma_db/
+
+# Env files / secrets
+.env
+.env.*
+tenants.json
+
+# Logs
+*.log
